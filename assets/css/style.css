@@ -755,7 +755,7 @@ body{
 }
 .categories_style_v1 .bg_overlay{
 	background: rgb(1, 34, 55);
-	opacity: 0.78;
+	opacity: 0.55;
 	transition: all .5s;
 }
 .categories_style_v1 .domar_content{
